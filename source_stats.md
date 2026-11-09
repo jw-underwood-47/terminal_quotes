@@ -1,4 +1,4 @@
-Bible: 19  
+Bible: 21  
 Analects: 13  
 Havamal: 7  
 Immanuel Kant: 9  
